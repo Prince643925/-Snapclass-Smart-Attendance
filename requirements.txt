@@ -15,4 +15,3 @@ segno # qr code generate
 pillow # image preprocessing
 
 streamlit
-

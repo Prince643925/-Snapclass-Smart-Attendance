@@ -27,3 +27,6 @@ def enroll_dialog():
                     st.rerun()
         else:
             st.warning('Please enter a subject code')
+
+
+
